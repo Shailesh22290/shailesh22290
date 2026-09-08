@@ -6,8 +6,8 @@ I'm passionate about transforming complex data into impactful solutions. With **
 
 
 ## 🔭 Current Research & Work
-- 🌦️ **Ensemble Optimization for Climate Prediction** – Working to optimize computational resources in Monsoon  prediction.(IIT Delhi, DST CoE).  
-- 🏙️ **VR-based Urban Safety Framework** – Developing a VR-based research framework to study how people perceive safety in urban environments.(IISER Bhopal).  
+- 🌦️ **Agentic GeoAI** – Working to develop a system which can understand the 3D lidar data by natural language user query and can perform actions, manipulations and even retrieve an answer in Natural language back to the user.  
+- 🏙️ **VR-based Urban Safety Framework** – Developing a VR-based research framework to study how people perceive safety in urban environments.
 
 ---
 
@@ -19,8 +19,8 @@ I'm passionate about transforming complex data into impactful solutions. With **
 ---
 
 ## 🧠 Projects & Research
-- 🤖 [**TrustFirstAI**]([https://github.com/Shailesh22290/analytical-ai-agent]) – An AI-powered data analysis system that understands natural language questions and performs accurate, hallucination-free analysis using pandas.
-- 🚗 [**License Plate Recognition**](https://github.com/shaileshkachhi/license-plate-recognition) – 94% accurate cross-platform CV system.  
+- 🤖 [**TrustFirstAI**](https://github.com/Shailesh22290/analytical-ai-agent) – An AI-powered data analysis system that understands natural language questions and performs accurate, hallucination-free analysis using pandas.
+- 🚗 [**License Plate Recognition**](https://github.com/shaileshkachhi/license-plate-recognition) – A computer vision application to automate the entry management system at different institutions and organisations
 - 💼 [**AI Job Portal**](https://github.com/shaileshkachhi/job-portal) – ML-driven recommendations + demographic analytics.  
 
 
