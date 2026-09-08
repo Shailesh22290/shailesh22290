@@ -2,7 +2,7 @@
 
 🚀 **Data Science Research Student | 🔬 Full Stack Developer | 🎓 BS Data Science @ IISER Bhopal**  
 
-I'm passionate about transforming complex data into impactful solutions. With **2+ years of experience** in ML, AI research, and full-stack development, I specialize in **climate AI, computer vision, and urban analytics**.  
+I'm passionate about transforming complex data into impactful solutions. With **2+ years of experience** in ML, AI research, and full-stack development, I specialize in **Geospatial AI, computer vision, and urban analytics**.  
 
 
 ## 🔭 Current Research & Work
@@ -13,30 +13,19 @@ I'm passionate about transforming complex data into impactful solutions. With **
 
 ## 💻 Technical Toolbox
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,php,mysql,pytorch,tensorflow,opencv,matlab,docker,firebase,supabase,git,github,vscode&perline=9" />
+<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,mysql,opencv,docker,git,&perline=9" />
 </p>
 
 ---
 
 ## 🧠 Projects & Research
-- 📊 [**CTR Prediction**](https://github.com/shaileshkachhi/ctr-prediction) – ML pipeline + SHAP interpretability.  
-- 👥 [**Customer Segmentation**](https://github.com/shaileshkachhi/customer-segmentation) – K-Means/DBSCAN + Power BI dashboards.  
-- 🗳️ [**Election Management System**](https://github.com/shaileshkachhi/election-management) – Dockerized secure full-stack app.  
+- 🤖 [**TrustFirstAI**]([https://github.com/Shailesh22290/analytical-ai-agent]) – An AI-powered data analysis system that understands natural language questions and performs accurate, hallucination-free analysis using pandas.
 - 🚗 [**License Plate Recognition**](https://github.com/shaileshkachhi/license-plate-recognition) – 94% accurate cross-platform CV system.  
 - 💼 [**AI Job Portal**](https://github.com/shaileshkachhi/job-portal) – ML-driven recommendations + demographic analytics.  
 
-<details>
-<summary>📚 More Projects</summary>
-- 🌦️ Climate Data Analysis – Statistical + ML methods on long-term precipitation datasets.  
-- 🚦 Traffic Surveillance – CV model for road classification + vehicle detection from drones.  
-</details>
 
 ---
 
-## 🔬 Research Internships
-- 🏢 **IIT Delhi (DST CoE Climate AI)** – Automated ensemble optimization for monsoon prediction.  
-- 🏙️ **IISER Bhopal (GeoAI4Cities Lab)** – VR–biometrics–LSTM framework for urban safety perception.  
-- 🚦 **IIT Mandi** – Traffic surveillance CV system for road/vehicle detection.  
 
 ---
 
